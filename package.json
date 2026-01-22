@@ -14,7 +14,7 @@
     "format": "prettier --write . && npm run lint:fix",
     "clean": "rm -rf .next node_modules/.cache",
     "semantic-release": "semantic-release",
-    "prepare": "husky"
+    "prepare": "npx husky"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

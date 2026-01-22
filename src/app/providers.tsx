@@ -22,7 +22,7 @@ const Providers = ({ children }: PropsWithChildren) => {
   const [queryClient] = useState(() => new QueryClient());
 
   return (
-    <Reshaped theme="legacy">
+    <Reshaped theme="HSFA">
       <ToastProvider>
         <QueryClientProvider client={queryClient}>
           {children}
